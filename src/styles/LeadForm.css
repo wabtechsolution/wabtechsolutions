@@ -1,0 +1,113 @@
+/* Shared lead form - mobile first, single source of form styling for Contact / Quotes / Service pages */
+.lf-form { width: 100%; font-family: 'Inter', sans-serif; color: #111827; }
+.lf-note { font-size: 13px; color: #6b7280; margin-bottom: 16px; }
+
+.lf-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.lf-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.lf-field label { font-size: 14px; font-weight: 500; color: #374151; }
+.lf-req { color: #dc2626; }
+
+.lf-field input,
+.lf-field select,
+.lf-field textarea {
+  width: 100%;
+  min-height: 48px;               /* comfortable touch target */
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #fafafa;
+  color: #111827;
+  font-family: inherit;
+  font-size: 16px;                /* 16px stops iOS Safari zooming on focus */
+  line-height: 1.4;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+.lf-field input::placeholder,
+.lf-field textarea::placeholder { color: #6b7280; opacity: 1; }
+.lf-field textarea { min-height: 130px; resize: vertical; }
+.lf-field select {
+  cursor: pointer;
+  padding-right: 42px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%236b7280' viewBox='0 0 16 16'%3E%3Cpath d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+.lf-field input:focus,
+.lf-field select:focus,
+.lf-field textarea:focus {
+  outline: none;
+  border-color: #7c3aed;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+}
+.lf-field.is-invalid input,
+.lf-field.is-invalid select,
+.lf-field.is-invalid textarea { border-color: #dc2626; background-color: #fff7f7; }
+.lf-field.is-invalid input:focus,
+.lf-field.is-invalid select:focus,
+.lf-field.is-invalid textarea:focus { box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2); }
+
+.lf-error { display: flex; align-items: flex-start; gap: 4px; font-size: 13px; line-height: 1.4; color: #b91c1c; }
+.lf-error svg { flex-shrink: 0; margin-top: 1px; }
+
+@media (min-width: 640px) {
+  .lf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 16px; }
+  .lf-field { grid-column: 1 / -1; }
+  .lf-field--half { grid-column: auto; }
+}
+
+/* Honeypot */
+.lf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Submit */
+.lf-submit {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 22px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c3aed, #db2777);
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s, opacity 0.2s;
+}
+@media (hover: hover) {
+  .lf-submit:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(124, 58, 237, 0.3); }
+}
+.lf-submit:focus-visible { outline: 3px solid #111827; outline-offset: 3px; }
+.lf-submit:disabled { opacity: 0.7; cursor: not-allowed; }
+
+.lf-spin { animation: lf-spin 1s linear infinite; }
+@keyframes lf-spin { to { transform: rotate(360deg); } }
+
+.lf-live { font-size: 14px; color: #6b7280; min-height: 0; margin-top: 8px; text-align: center; }
+
+.lf-alert { display: flex; align-items: flex-start; gap: 8px; padding: 14px 16px; margin-top: 16px; border-radius: 10px; font-size: 14px; line-height: 1.5; }
+.lf-alert svg { flex-shrink: 0; margin-top: 1px; }
+.lf-alert--error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+/* Success panel */
+.lf-success { text-align: center; padding: 32px 8px; color: #065f46; outline: none; }
+.lf-success svg { color: #059669; margin: 0 auto 12px; }
+.lf-success h3 { font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: #111827; margin-bottom: 8px; }
+.lf-success p { color: #4b5563; font-size: 16px; line-height: 1.6; max-width: 420px; margin: 0 auto; }
+.lf-success-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+.lf-btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 20px; border-radius: 10px;
+  border: 1px solid #d1d5db; background: #fff; color: #111827;
+  font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; cursor: pointer; text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+.lf-btn-secondary:hover { border-color: #7c3aed; color: #7c3aed; }
+@media (min-width: 480px) { .lf-success-actions { flex-direction: row; justify-content: center; } }

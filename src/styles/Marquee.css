@@ -1,0 +1,20 @@
+.marquee-wrapper { width: 100%; overflow: hidden; padding: 14px 0; white-space: nowrap; position: relative; }
+.marquee-track { display: flex; width: max-content; gap: 6px; animation: marqueeScroll 28s linear infinite; }
+.marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
+
+.Marqueebox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+.Marqueespan { width: 6px; height: 6px; border-radius: 50%; background-color: rgb(151, 91, 240); display: inline-block; flex-shrink: 0; }
+
+@keyframes marqueeScroll { from { transform: translateX(0); } to { transform: translateX(-33.333%); } }
+
+@media (min-width: 576px) { .Marqueebox { padding: 7px 12px; font-size: 13px; gap: 7px; } .Marqueespan { width: 7px; height: 7px; } }
+@media (min-width: 992px) { .Marqueebox { padding: 8px 16px; font-size: 14px; gap: 8px; border-radius: 10px; } .Marqueespan { width: 8px; height: 8px; } }

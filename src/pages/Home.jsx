@@ -1,0 +1,192 @@
+import { useRef } from 'react';
+import { Link } from 'react-router-dom';
+import {
+  ArrowRight, Clock9, CodeXml, FileCode, GraduationCap, Palette, Rocket, ShieldCheck,
+  Smartphone, Sparkles, Users, Wallet,
+} from 'lucide-react';
+import Seo from '../components/Seo';
+import Marquee from '../components/Marquee';
+import StatsSection from '../components/StatsSection';
+import Testimonials from '../components/Testimonials';
+import useReveal from '../hooks/useReveal';
+import { serviceData } from '../data/serviceData';
+import '../styles/Home.css';
+
+const SERVICE_ICONS = { CodeXml, Smartphone, GraduationCap, Palette };
+const ICON_TONES = ['pink', 'purple', 'gradient', 'gradient'];
+
+const HERO_STATS = ['150+ projects delivered', '4.5/5 ratings', '20+ colleges', '24h response'];
+
+const FEATURES = [
+  { Icon: Rocket, title: 'Real-world experience', text: 'Built like products that ship to users — not just demos.' },
+  { Icon: Wallet, title: 'Affordable pricing', text: 'Student-friendly rates with transparent, no-surprise quotes.' },
+  { Icon: Clock9, title: 'Fast delivery', text: 'Most projects ready in 7–14 days with daily progress updates.' },
+  { Icon: FileCode, title: 'Clean & documented', text: 'Readable code, README, architecture diagrams and a viva guide.' },
+  { Icon: ShieldCheck, title: 'Plagiarism-free', text: 'Every project is original work, written from scratch for you.' },
+  { Icon: Users, title: '1-on-1 support', text: 'A dedicated developer who understands your syllabus and goals.' },
+];
+
+const Home = () => {
+  const pageRef = useRef(null);
+  useReveal(pageRef);
+
+  return (
+    <div className="home" ref={pageRef}>
+      <Seo
+        title="Web & App Development Agency in Mohali | WebTechSolution"
+        description="Mohali-based studio building production-grade websites, mobile apps, UI/UX design and final-year academic projects — clean code, full docs and viva support."
+        path="/"
+      />
+
+      {/* ───────── Hero ───────── */}
+      <section className="hm-hero">
+        <div className="container hm-hero-inner rise">
+          <p className="hm-pill">Web &amp; app development studio · Mohali</p>
+          <h1 className="hm-title">
+            <span className="hm-title-sm">We Build Your</span>
+            <span className="hm-gradient hm-title-lg">Academic Projects</span>
+            <span className="hm-title-lg">Like Real Products</span>
+          </h1>
+          <p className="hm-lead">
+            From major projects to full-stack apps — we engineer production-grade code, polished UI, and complete
+            documentation that helps you stand out.
+          </p>
+
+          <div className="hm-actions">
+            <Link to="/quotes" className="hm-btn hm-btn--primary">
+              Get Started <ArrowRight size={20} aria-hidden="true" />
+            </Link>
+            <Link to="/portfolio" className="hm-btn hm-btn--ghost">
+              View Projects
+            </Link>
+          </div>
+
+          <ul className="hm-trust">
+            {HERO_STATS.map((stat) => (
+              <li key={stat}>{stat}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ───────── About ───────── */}
+      <section className="hm-section container hm-about" id="about">
+        <div data-reveal="left">
+          <p className="hm-pill">Who we are</p>
+          <h2 className="hm-h2">
+            A studio built <span className="hm-gradient">by students, for students</span>
+          </h2>
+          <p className="hm-text">
+            WebTechSolution crafts academic and real-world projects with the polish of a production team. From idea to
+            viva — we ship code that actually works, with clean documentation and reports your professors will love.
+          </p>
+          <div className="hm-actions hm-actions--start">
+            <Link to="/services" className="hm-btn hm-btn--primary">
+              View All services <ArrowRight size={20} aria-hidden="true" />
+            </Link>
+            <Link to="/quotes" className="hm-btn hm-btn--ghost">
+              Get a Quote
+            </Link>
+          </div>
+        </div>
+        <div className="hm-sparkle" aria-hidden="true" data-reveal="right">
+          <Sparkles color="rgb(190, 165, 250)" size={100} />
+        </div>
+      </section>
+
+      {/* ───────── Services ───────── */}
+      <section className="hm-section container hm-center" id="services">
+        <div data-reveal>
+          <p className="hm-pill">What we do</p>
+          <h2 className="hm-h2">
+            Services crafted for <span className="hm-gradient">student creators</span>
+          </h2>
+        </div>
+        <ul className="hm-grid hm-grid--services">
+          {serviceData.map((service, i) => {
+            const Icon = SERVICE_ICONS[service.icon];
+            return (
+              <li key={service.id} data-reveal>
+                <Link to={`/services/${service.slug}`} className="hm-service">
+                  <span className={`hm-icon hm-icon--${ICON_TONES[i]}`}>
+                    <Icon size={24} aria-hidden="true" />
+                  </span>
+                  <h3>{service.title}</h3>
+                  <p>{service.tagline}</p>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+        <div data-reveal>
+          <Link to="/services" className="hm-btn hm-btn--primary">
+            View All services <ArrowRight size={20} aria-hidden="true" />
+          </Link>
+        </div>
+      </section>
+
+      {/* ───────── Tech marquee ───────── */}
+      <section className="hm-marquee" aria-labelledby="stack-heading">
+        <p className="hm-eyebrow">Technologies we use</p>
+        <h2 id="stack-heading" className="hm-h3">A modern stack, mastered.</h2>
+        <Marquee />
+      </section>
+
+      <div className="hm-stats">
+        <StatsSection />
+      </div>
+
+      {/* ───────── Why us ───────── */}
+      <section className="hm-section container hm-center">
+        <div data-reveal>
+          <p className="hm-pill">Why choose us</p>
+          <h2 className="hm-h2">
+            Built different. <span className="hm-gradient">Built better.</span>
+          </h2>
+        </div>
+        <ul className="hm-grid hm-grid--features">
+          {FEATURES.map(({ Icon, title, text }) => (
+            <li key={title} className="hm-feature" data-reveal>
+              <span className="hm-feature-icon">
+                <Icon size={24} aria-hidden="true" />
+              </span>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* ───────── Testimonials ───────── */}
+      <section className="hm-section container hm-center hm-testimonials">
+        <div data-reveal>
+          <p className="hm-pill">Testimonials</p>
+          <h2 className="hm-h2">
+            Loved by <span className="hm-gradient">2,000+ Students</span>
+          </h2>
+        </div>
+        <Testimonials />
+      </section>
+
+      {/* ───────── CTA ───────── */}
+      <section className="hm-section container">
+        <div className="hm-cta" data-reveal>
+          <h2 className="hm-h2 hm-h2--cta">
+            Ready to build something <span className="hm-gradient">remarkable?</span>
+          </h2>
+          <p className="hm-text">Get a custom proposal in 24 hours — fixed price, real deliverables.</p>
+          <div className="hm-actions">
+            <Link to="/quotes" className="hm-btn hm-btn--primary">
+              Request a Quote
+            </Link>
+            <Link to="/portfolio" className="hm-btn hm-btn--ghost">
+              View Portfolio
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default Home;

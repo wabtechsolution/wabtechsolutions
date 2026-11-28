@@ -1,0 +1,37 @@
+/* pf- prefixed: the old .portfolio-card/.portfolio-grid names were also defined in the service-page CSS
+   with different sizes, so whichever stylesheet loaded last won. */
+.pf-wrap { width: 100%; max-width: 1400px; margin: 0 auto; padding: 24px 16px 64px; background: transparent; }
+
+.pf-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 32px; }
+.pf-filter {
+  min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid #e5e7eb; background: #f9fafb; color: #4b5563;
+  font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 600; cursor: pointer; transition: transform 0.3s ease, color 0.3s;
+}
+.pf-filter:hover { transform: translateY(-2px); }
+.pf-filter.is-active { background: linear-gradient(90deg, #7c3aed 0%, #db2777 100%); color: #fff; border-color: transparent; box-shadow: 0 10px 20px rgba(236, 72, 153, 0.18); }
+
+.pf-grid { list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.pf-card {
+  position: relative; overflow: hidden; border-radius: 28px; background: #111827; aspect-ratio: 16 / 11;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+@media (hover: hover) { .pf-card:hover { transform: translateY(-8px); box-shadow: 0 18px 32px rgba(17, 24, 39, 0.16); } }
+.pf-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pf-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(255, 255, 255, 0.9) 10%, rgba(255, 255, 255, 0.4) 48%, rgba(255, 255, 255, 0.03) 100%); }
+.pf-content { position: absolute; left: 18px; right: 18px; bottom: 18px; z-index: 2; font-family: 'Space Grotesk', sans-serif; }
+.pf-category { margin-bottom: 8px; color: #0e7490; font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.pf-content h3 { margin-bottom: 12px; color: #111827; font-size: 21px; font-weight: 700; line-height: 1.15; }
+.pf-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.pf-tags span { display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.96); color: #4b5563; font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 500; }
+
+@media (min-width: 700px) {
+  .pf-wrap { padding: 24px 24px 72px; }
+  .pf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .pf-content { left: 24px; bottom: 22px; }
+  .pf-content h3 { font-size: 24px; }
+  .pf-tags span { height: 34px; font-size: 14px; }
+}
+@media (min-width: 1100px) {
+  .pf-wrap { padding-inline: 40px; }
+  .pf-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+}

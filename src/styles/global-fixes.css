@@ -1,0 +1,40 @@
+/* Site-wide accessibility, overflow and motion safeguards. Imported once from Navigation.jsx. */
+
+:focus-visible { outline: 3px solid #7c3aed; outline-offset: 2px; border-radius: 4px; }
+.lf-field input:focus-visible, .lf-field select:focus-visible, .lf-field textarea:focus-visible { outline: none; }
+
+.skip-link {
+  position: absolute; left: 12px; top: -64px; z-index: 2000;
+  background: #111827; color: #fff; padding: 10px 16px; border-radius: 8px; font-weight: 600;
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 12px; }
+main:focus { outline: none; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Overflow guards */
+img, svg, video { max-width: 100%; }
+.footer-contact-item a, .footer-contact-item span { overflow-wrap: anywhere; min-width: 0; }
+.footer-contact-item a:hover { color: #7c3aed; }
+.timeline-container { overflow-x: clip; }
+
+/* Hero entrance that never hides text (opacity untouched => no LCP delay) */
+@keyframes rise-in { from { transform: translateY(32px); } to { transform: none; } }
+.rise { animation: rise-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+.route-loading { min-height: 60vh; display: grid; place-items: center; color: #6b7280; font-family: 'Inter', sans-serif; }
+
+.notfound { min-height: 70vh; display: grid; place-content: center; text-align: center; padding: 120px 20px 60px; gap: 12px; }
+.notfound h1 { font-size: clamp(3rem, 14vw, 6rem); background: linear-gradient(120deg, #975bf0, #e356c9); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.notfound p { color: #6b7280; }
+.notfound a { justify-self: center; margin-top: 12px; padding: 12px 24px; border-radius: 10px; color: #fff; font-weight: 600; background: linear-gradient(120deg, #7c3aed, #db2777); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .marquee-track { animation: none !important; }
+}

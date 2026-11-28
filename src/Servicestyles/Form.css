@@ -1,0 +1,33 @@
+/* Process timeline (ProcessTimeline.jsx). Mobile first: single column, line on the left. */
+.timeline-container { position: relative; width: 100%; max-width: 1000px; margin: 40px auto 0; padding: 12px 0; text-align: left; }
+
+.timeline-line {
+  position: absolute; left: 20px; top: 0; width: 3px; height: 100%;
+  background: linear-gradient(to bottom, #a855f7, #ec4899);
+  transform: translateX(-50%);
+}
+
+.timeline-item { position: relative; width: 100%; padding: 16px 8px 16px 52px; }
+.timeline-item .dot {
+  position: absolute; top: 24px; left: 20px; width: 14px; height: 14px;
+  background: linear-gradient(135deg, #a855f7, #ec4899); border-radius: 50%;
+  transform: translateX(-50%);
+}
+
+.content .step { color: #6d28d9; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+.content h3 { margin: 5px 0; font-size: 20px; color: #111827; }
+.content p { color: #4b5563; font-size: 14px; line-height: 1.6; }
+.txt { font-family: 'Space Grotesk', sans-serif; }
+.txt2 { font-family: 'Inter', sans-serif; }
+
+/* Alternating layout from tablet up */
+@media (min-width: 769px) {
+  .timeline-container { margin-top: 64px; }
+  .timeline-line { left: 50%; }
+  .timeline-item { width: 50%; padding: 20px 40px; }
+  .timeline-item.left { left: 0; text-align: right; }
+  .timeline-item.right { left: 50%; text-align: left; }
+  .timeline-item.left .dot { left: 100%; }
+  .timeline-item.right .dot { left: 0; }
+  .content h3 { font-size: 24px; }
+}
