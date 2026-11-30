@@ -8,7 +8,7 @@ export const SITE = {
   url: (val(env.SITE_URL) || 'https://webtechsolution.in').replace(/\/+$/, ''),
   email: val(env.CONTACT_EMAIL) || 'wabtechsolution2026@gmail.com',
   phone: val(env.CONTACT_PHONE) || '+91 7508907832',
-  whatsapp: (val(env.WHATSAPP_NUMBER) || '+91 7508907832').replace(/\D/g, ''),
+  whatsapp: (val(env.WHATSAPP_NUMBER) || '917508907832').replace(/\D/g, ''),
   location: 'Mohali, Punjab',
   // Footer only renders the networks you actually fill in (no dead links to instagram.com etc.)
   social: {
