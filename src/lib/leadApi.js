@@ -8,7 +8,7 @@ import { cleanMessage, cleanText, normalizePhone } from './validation';
  * the data, appends the Google Sheet row, sends the HTML email and the WhatsApp message.
  * Nothing sensitive is ever shipped to the browser. The only public value is the endpoint URL.
  */
-const ENDPOINT = (import.meta.env.VITE_LEAD_ENDPOINT || '').trim();
+const ENDPOINT = (import.meta.env.LEAD_ENDPOINT || '').trim();
 
 const COOLDOWN_MS = 30_000; // minimum gap between successful submissions from one browser
 const MIN_FILL_MS = 1_200; // humans cannot fill + send faster than this
@@ -62,7 +62,7 @@ export async function submitLead({ formType, values, startedAt, honeypot }) {
   if (Date.now() - lastSent.get() < COOLDOWN_MS) {
     throw new LeadError('cooldown', 'Please wait a few seconds before sending another request.');
   }
-  if (!ENDPOINT) throw new LeadError('config', 'VITE_LEAD_ENDPOINT is not configured.');
+  if (!ENDPOINT) throw new LeadError('config', 'LEAD_ENDPOINT is not configured.');
 
   const body = JSON.stringify({
     formType,
