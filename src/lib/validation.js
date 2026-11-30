@@ -1,5 +1,5 @@
 // Shared validation + sanitising helpers. The Apps Script re-validates everything server-side;
-// this layer exists for fast, friendly feedback done.
+// this layer exists for fast, friendly feedback.
 const CONTROL_CHARS = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g;
 
 export const cleanText = (v) => String(v ?? '').replace(CONTROL_CHARS, '').replace(/\s+/g, ' ').trim();
