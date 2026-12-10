@@ -33,7 +33,7 @@ const Home = () => {
   return (
     <div className="home" ref={pageRef}>
       <Seo
-        title="Web & App Development Agency in Mohali | WebTechSolution"
+        title="Web & App Development Agency in Mohali | Crown Tech Studio"
         description="Mohali-based studio building production-grade websites, mobile apps, UI/UX design and final-year academic projects — clean code, full docs and viva support."
         path="/"
       />
@@ -77,7 +77,7 @@ const Home = () => {
             A studio built <span className="hm-gradient">by students, for students</span>
           </h2>
           <p className="hm-text">
-            WebTechSolution crafts academic and real-world projects with the polish of a production team. From idea to
+            Crown Tech Studio crafts academic and real-world projects with the polish of a production team. From idea to
             viva — we ship code that actually works, with clean documentation and reports your professors will love.
           </p>
           <div className="hm-actions hm-actions--start">

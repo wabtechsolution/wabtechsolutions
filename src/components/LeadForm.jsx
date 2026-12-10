@@ -100,7 +100,7 @@ export default function LeadForm({ variant = 'contact', defaultValues, className
         <div className="lf-success-actions">
           <a
             className="lf-btn-secondary"
-            href={whatsappLink(`Hi WebTechSolution! I just sent a ${config.formType.toLowerCase()} from your website.`)}
+            href={whatsappLink(`Hi crowntechstudio! I just sent a ${config.formType.toLowerCase()} from your website.`)}
             target="_blank"
             rel="noopener noreferrer"
           >

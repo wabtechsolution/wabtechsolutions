@@ -21,7 +21,7 @@ const Quotes = () => {
   return (
     <div className="qt-page" ref={pageRef}>
       <Seo
-        title="Get a Free Quote | Web, App & Project Development | WebTechSolution"
+        title="Get a Free Quote | Web, App & Project Development | crowntechstudio"
         description="Tell us about your project and get a fixed-price proposal, timeline and deliverables within 24 hours. No upfront payment, no obligation."
         path="/quotes"
       />

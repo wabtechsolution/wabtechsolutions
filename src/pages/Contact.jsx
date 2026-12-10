@@ -13,7 +13,7 @@ const Contact = () => {
   return (
     <div className="contact-page" ref={pageRef}>
       <Seo
-        title="Contact WebTechSolution | Web & App Development in Mohali"
+        title="Contact crowntechstudio | Web & App Development in Mohali"
         description="Talk to our Mohali team about your website, app, UI/UX or academic project. Send a message and we respond within 24 hours."
         path="/contact"
       />
@@ -36,7 +36,7 @@ const Contact = () => {
             </div>
             <h2 className="contact-about-title">About us</h2>
             <p className="contact-about-text">
-              WebTechSolution is a small studio of senior engineers and designers helping students ship academic and
+              crowntechstudio is a small studio of senior engineers and designers helping students ship academic and
               real-world projects that look and feel like production software. We treat every project — minor or major —
               with the same care: clean architecture, real tests, full docs, and a polished UI.
             </p>

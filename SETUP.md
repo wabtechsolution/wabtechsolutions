@@ -1,10 +1,10 @@
-# WebTechSolution – complete project (React + Vite, frontend only)
+# crowntechstudio – complete project (React + Vite, frontend only)
 
 This is a full project: it has its own `package.json`, so you can run it from a new folder.
 
 ## Run it
 ```
-cd webtechsolution-full
+cd crowntechstudio-full
 npm install
 copy .env.example .env.local      (Windows)   |   cp .env.example .env.local
 npm run dev
@@ -29,7 +29,7 @@ Gmail limit via Apps Script: about 100 emails/day (Workspace about 1,500).
 Import the repo → Framework: Vite → add the env vars from `.env.example` → Deploy.
 
 ## Before you go live
-- Domain: replace `https://webtechsolution.in` in `index.html` and `public/sitemap.xml` if different.
+- Domain: replace `https://crowntechstudio.in` in `index.html` and `public/sitemap.xml` if different.
 - Real phone/WhatsApp: set `VITE_CONTACT_PHONE` and `VITE_WHATSAPP_NUMBER` (placeholder is 98765 43210), then add `telephone` to the JSON-LD in `index.html`.
 - Make your numbers consistent (hero says 150+ projects / 4.5 rating / 20+ colleges, stats section says 500+ / 4.9 / 150+).
 - Search Console: add the site, submit `/sitemap.xml`. Create a Google Business Profile (Mohali). List the agency on Clutch / GoodFirms / Sortlist / Justdial.

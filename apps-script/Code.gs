@@ -1,5 +1,5 @@
 /**
- * WebTechSolution - lead handler (Google Apps Script web app)
+ * crowntechstudio - lead handler (Google Apps Script web app)
  *
  * Flow:  React form -> doPost -> validate -> Google Sheet row -> HTML email -> WhatsApp Cloud API
  *
@@ -24,7 +24,7 @@ var FORM_TYPES = ['Contact', 'Quote Request', 'Consultation Request'];
 var MAX_PER_EMAIL_PER_HOUR = 3;
 
 function doGet() {
-  return json_({ ok: true, service: 'webtechsolution-leads' });
+  return json_({ ok: true, service: 'crowntechstudio-leads' });
 }
 
 function doPost(e) {
@@ -197,7 +197,7 @@ function sendEmail_(l) {
     to: to,
     subject: 'New ' + l.formType + ' - ' + l.name,
     replyTo: l.email,
-    name: 'WebTechSolution Website',
+    name: 'crowntechstudio Website',
     htmlBody: html,
     body: plain
   });

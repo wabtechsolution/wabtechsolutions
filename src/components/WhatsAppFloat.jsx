@@ -6,7 +6,7 @@ import '../styles/WhatsAppFloat.css';
 export default function WhatsAppFloat() {
   return (
     <a
-      href={whatsappLink('Hi WebTechSolution! I would like to know more about your services.')}
+      href={whatsappLink('Hi crowntechstudio! I would like to know more about your services.')}
       target="_blank"
       rel="noopener noreferrer"
       className="whatsapp-float"

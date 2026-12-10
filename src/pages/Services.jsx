@@ -17,7 +17,7 @@ const Services = () => {
   return (
     <div ref={ref}>
       <Seo
-        title="Web, App, UI/UX & Academic Project Services | WebTechSolution"
+        title="Web, App, UI/UX & Academic Project Services | crowntechstudio"
         description="Web development, cross-platform app development, UI/UX design and final-year academic projects from a Mohali studio — production-grade code, documentation and viva prep."
         path="/services"
       />
