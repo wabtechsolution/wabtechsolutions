@@ -87,7 +87,7 @@ const Navbar = () => {
 
   return (
     <>
-      <div className="progress-bar" ref={barRef} aria-hidden="true" />
+      <div  ref={barRef} aria-hidden="true" />
 
       <header className={`Nav${scrolled ? ' Nav--scrolled' : ''}`}>
         <nav className="Navpages" aria-label="Primary">

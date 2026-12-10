@@ -1,26 +1,15 @@
 /* ===== Progress bar (scaleX is GPU-composited; width animation was not) ===== */
-.progress-bar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  height: 3px;
-  width: 100%;
-  transform: scaleX(0);
-  transform-origin: left;
-  background: linear-gradient(to right, #7c3aed, #ec4899);
-  z-index: 9999;
-  will-change: transform;
-}
+
 
 /* ===== Navbar ===== */
 .Nav {
-  position: fixed;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
+  position: sticky;
+   top: 0;
+  /* left: 50%; */
+ /* transform: translateX(50%); */
   z-index: 100;
   width: 100%;
-  max-width: 1350px;
+  /* max-width: 1350px; */
   height: 60px;
   border: 1px solid transparent;
   border-radius: 0;
@@ -28,8 +17,8 @@
     border-radius 0.4s ease, box-shadow 0.4s ease;
 }
 .Nav--scrolled {
-  top: 12px;
-  width: calc(100% - 24px);
+  top: 0px;
+  /* width: calc(100% - 24px); */
   background-color: rgba(255, 255, 255, 0.88);
   border-color: rgba(0, 0, 0, 0.1);
   border-radius: 12px;
