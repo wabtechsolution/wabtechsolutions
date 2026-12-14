@@ -1,33 +1,90 @@
-import { useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { useRef, useState, useEffect } from "react";
+import { Link } from "react-router-dom";
+
 import {
-  ArrowRight, Clock9, CodeXml, FileCode, GraduationCap, Palette, Rocket, ShieldCheck,
-  Smartphone, Sparkles, Users, Wallet,
-} from 'lucide-react';
-import Seo from '../components/Seo';
-import Marquee from '../components/Marquee';
-import StatsSection from '../components/StatsSection';
-import Testimonials from '../components/Testimonials';
-import useReveal from '../hooks/useReveal';
-import { serviceData } from '../data/serviceData';
-import '../styles/Home.css';
-import BannerImg from '../../public/assets/nat-8z33PrhJKJ8-unsplash.jpg'
-
+  ArrowRight,
+  Clock9,
+  CodeXml,
+  FileCode,
+  GraduationCap,
+  Palette,
+  Rocket,
+  ShieldCheck,
+  Smartphone,
+  Sparkles,
+  Users,
+  Wallet,
+} from "lucide-react";
+import Seo from "../components/Seo";
+import Marquee from "../components/Marquee";
+import StatsSection from "../components/StatsSection";
+import Testimonials from "../components/Testimonials";
+import useReveal from "../hooks/useReveal";
+import { serviceData } from "../data/serviceData";
+import "../styles/Home.css";
+import BannerImg from "../../public/assets/Moody Triple-Laptop Coding Studio.png";
+import Features from "../components/Features";
 const SERVICE_ICONS = { CodeXml, Smartphone, GraduationCap, Palette };
-const ICON_TONES = ['pink', 'purple', 'gradient', 'gradient'];
+const ICON_TONES = ["pink", "purple", "gradient", "gradient"];
 
-const HERO_STATS = ['150+ projects delivered', '4.5/5 ratings', '20+ colleges', '24h response'];
+const HERO_STATS = [
+  "150+ projects delivered",
+  "4.5/5 ratings",
+  "20+ colleges",
+  "24h response",
+];
 
 const FEATURES = [
-  { Icon: Rocket, title: 'Real-world experience', text: 'Built like products that ship to users — not just demos.' },
-  { Icon: Wallet, title: 'Affordable pricing', text: 'Student-friendly rates with transparent, no-surprise quotes.' },
-  { Icon: Clock9, title: 'Fast delivery', text: 'Most projects ready in 7–14 days with daily progress updates.' },
-  { Icon: FileCode, title: 'Clean & documented', text: 'Readable code, README, architecture diagrams and a viva guide.' },
-  { Icon: ShieldCheck, title: 'Plagiarism-free', text: 'Every project is original work, written from scratch for you.' },
-  { Icon: Users, title: '1-on-1 support', text: 'A dedicated developer who understands your syllabus and goals.' },
+  {
+    Icon: Rocket,
+    title: "Real-world experience",
+    text: "Built like products that ship to users — not just demos.",
+  },
+  {
+    Icon: Wallet,
+    title: "Affordable pricing",
+    text: "Student-friendly rates with transparent, no-surprise quotes.",
+  },
+  {
+    Icon: Clock9,
+    title: "Fast delivery",
+    text: "Most projects ready in 7–14 days with daily progress updates.",
+  },
+  {
+    Icon: FileCode,
+    title: "Clean & documented",
+    text: "Readable code, README, architecture diagrams and a viva guide.",
+  },
+  {
+    Icon: ShieldCheck,
+    title: "Plagiarism-free",
+    text: "Every project is original work, written from scratch for you.",
+  },
+  {
+    Icon: Users,
+    title: "1-on-1 support",
+    text: "A dedicated developer who understands your syllabus and goals.",
+  },
 ];
 
 const Home = () => {
+  const words = ["Business", "Brand", "Ideas", "Vision", "Startup"];
+
+  const [currentWord, setCurrentWord] = useState(0);
+  const [animate, setAnimate] = useState(true);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setAnimate(false);
+
+      setTimeout(() => {
+        setCurrentWord((prev) => (prev + 1) % words.length);
+        setAnimate(true);
+      }, 300);
+    }, 2500);
+
+    return () => clearInterval(interval);
+  }, []);
   const pageRef = useRef(null);
   useReveal(pageRef);
 
@@ -41,17 +98,29 @@ const Home = () => {
 
       {/* ───────── Hero ───────── */}
       <section className="hm-hero">
-        <img src={BannerImg} alt="error" className='banner-Img' />
+        <img src={BannerImg} alt="error" className="banner-Img" />
         <div className="container hm-hero-inner rise">
-          <p className="hm-pill">Web &amp; app development studi</p>
+          <p className="hm-pill">GLOBAL IT & DIGITAL SOLUTIONS</p>
+
           <h1 className="hm-title">
-            <span className="hm-title-sm">We Build Your</span>
-            <span className="hm-gradient hm-title-lg">Academic Projects</span>
-            <span className="hm-title-lg">Like Real Products</span>
+            
+              <span>Your</span> <span className={`changing-word ${animate ? "show" : ""} hm-gradient`}>
+                {words[currentWord]}
+              </span>
+             
+           
+
+            <span className="hm-title-line">
+             
+              <span className="digital-word">Now Digital</span>
+            </span>
           </h1>
+
           <p className="hm-lead">
-            From major projects to full-stack apps — we engineer production-grade code, polished UI, and complete
-            documentation that helps you stand out.
+            We design, develop, and deliver innovative digital solutions that
+            help businesses grow, brands stand out, and ideas become reality.
+            From modern websites to scalable applications, we bring technology
+            and creativity together
           </p>
 
           <div className="hm-actions">
@@ -62,13 +131,13 @@ const Home = () => {
               View Projects
             </Link>
           </div>
-
           {/* <ul className="hm-trust">
             {HERO_STATS.map((stat) => (
               <li key={stat}>{stat}</li>
             ))}
           </ul> */}
         </div>
+        <Features />
       </section>
 
       {/* ───────── About ───────── */}
@@ -76,11 +145,14 @@ const Home = () => {
         <div data-reveal="left">
           <p className="hm-pill">Who we are</p>
           <h2 className="hm-h2">
-            A studio built <span className="hm-gradient">by students, for students</span>
+            A studio built{" "}
+            <span className="hm-gradient">by students, for students</span>
           </h2>
           <p className="hm-text">
-            Crown Tech Studio crafts academic and real-world projects with the polish of a production team. From idea to
-            viva — we ship code that actually works, with clean documentation and reports your professors will love.
+            Crown Tech Studio crafts academic and real-world projects with the
+            polish of a production team. From idea to viva — we ship code that
+            actually works, with clean documentation and reports your professors
+            will love.
           </p>
           <div className="hm-actions hm-actions--start">
             <Link to="/services" className="hm-btn hm-btn--primary">
@@ -101,7 +173,8 @@ const Home = () => {
         <div data-reveal>
           <p className="hm-pill">What we do</p>
           <h2 className="hm-h2">
-            Services crafted for <span className="hm-gradient">student creators</span>
+            Services crafted for{" "}
+            <span className="hm-gradient">student creators</span>
           </h2>
         </div>
         <ul className="hm-grid hm-grid--services">
@@ -130,7 +203,9 @@ const Home = () => {
       {/* ───────── Tech marquee ───────── */}
       <section className="hm-marquee" aria-labelledby="stack-heading">
         <p className="hm-eyebrow">Technologies we use</p>
-        <h2 id="stack-heading" className="hm-h3">A modern stack, mastered.</h2>
+        <h2 id="stack-heading" className="hm-h3">
+          A modern stack, mastered.
+        </h2>
         <Marquee />
       </section>
 
@@ -174,9 +249,12 @@ const Home = () => {
       <section className="hm-section container">
         <div className="hm-cta" data-reveal>
           <h2 className="hm-h2 hm-h2--cta">
-            Ready to build something <span className="hm-gradient">remarkable?</span>
+            Ready to build something{" "}
+            <span className="hm-gradient">remarkable?</span>
           </h2>
-          <p className="hm-text">Get a custom proposal in 24 hours — fixed price, real deliverables.</p>
+          <p className="hm-text">
+            Get a custom proposal in 24 hours — fixed price, real deliverables.
+          </p>
           <div className="hm-actions">
             <Link to="/quotes" className="hm-btn hm-btn--primary">
               Request a Quote
