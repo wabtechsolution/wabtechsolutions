@@ -11,6 +11,7 @@ import Testimonials from '../components/Testimonials';
 import useReveal from '../hooks/useReveal';
 import { serviceData } from '../data/serviceData';
 import '../styles/Home.css';
+import BannerImg from '../../public/assets/nat-8z33PrhJKJ8-unsplash.jpg'
 
 const SERVICE_ICONS = { CodeXml, Smartphone, GraduationCap, Palette };
 const ICON_TONES = ['pink', 'purple', 'gradient', 'gradient'];
@@ -40,6 +41,7 @@ const Home = () => {
 
       {/* ───────── Hero ───────── */}
       <section className="hm-hero">
+        <img src={BannerImg} alt="error" className='banner-Img' />
         <div className="container hm-hero-inner rise">
           <p className="hm-pill">Web &amp; app development studio · Mohali</p>
           <h1 className="hm-title">
@@ -61,11 +63,11 @@ const Home = () => {
             </Link>
           </div>
 
-          <ul className="hm-trust">
+          {/* <ul className="hm-trust">
             {HERO_STATS.map((stat) => (
               <li key={stat}>{stat}</li>
             ))}
-          </ul>
+          </ul> */}
         </div>
       </section>
 

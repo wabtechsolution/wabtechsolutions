@@ -32,7 +32,7 @@ export const serviceData = [
       "Custom multi-page web applications",
       "Authentication, dashboards & admin panels",
       "Database integration with secure APIs",
-      "Responsive design across all devices",
+      "Responsive design across all devices", 
       "SEO optimization & performance tuning",
       "Cloud deployment with CI/CD",
     ],
