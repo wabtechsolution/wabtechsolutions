@@ -103,15 +103,13 @@ const Home = () => {
           <p className="hm-pill">GLOBAL IT & DIGITAL SOLUTIONS</p>
 
           <h1 className="hm-title">
-            
-              <span>Your</span> <span className={`changing-word ${animate ? "show" : ""} hm-gradient`}>
-                {words[currentWord]}
-              </span>
-             
-           
-
+            <span>Your</span>{" "}
+            <span
+              className={`changing-word ${animate ? "show" : ""} hm-gradient`}
+            >
+              {words[currentWord]}
+            </span>
             <span className="hm-title-line">
-             
               <span className="digital-word">Now Digital</span>
             </span>
           </h1>
@@ -140,8 +138,13 @@ const Home = () => {
         <Features />
       </section>
 
+      {/*  stats Section */}
+
+      <div className="hm-stats">
+        <StatsSection />
+      </div>
       {/* ───────── About ───────── */}
-      <section className="hm-section container hm-about" id="about">
+      {/* <section className="hm-section container hm-about" id="about">
         <div data-reveal="left">
           <p className="hm-pill">Who we are</p>
           <h2 className="hm-h2">
@@ -166,7 +169,95 @@ const Home = () => {
         <div className="hm-sparkle" aria-hidden="true" data-reveal="right">
           <Sparkles color="rgb(190, 165, 250)" size={100} />
         </div>
-      </section>
+      </section> */}
+
+      
+{/* ABOUT SECTION */}
+<section className="hm-about-section" id="about">
+  <div className="hm-about-wrapper">
+
+    <div className="hm-about-content" data-reveal="left">
+
+      <span className="hm-about-label">
+        <Sparkles size={16} />
+        WHO WE ARE
+      </span>
+
+      <h2>
+        Your Vision.
+        <br />
+        Our Technology.
+        <br />
+        <span>Infinite Possibilities.</span>
+      </h2>
+
+      <p className="hm-about-description">
+        Crown Tech Studio is a technology and digital solutions
+        agency helping businesses, startups, and brands turn
+        ambitious ideas into powerful digital experiences.
+      </p>
+
+      <p className="hm-about-description">
+        From custom websites and scalable applications to
+        modern UI/UX design and creative digital solutions,
+        we combine innovation, strategy, and technology
+        to help your business move forward.
+      </p>
+
+      <div className="hm-about-buttons">
+        <Link to="/services" className="hm-about-primary">
+          Explore Our Services <ArrowRight size={19}/>
+        </Link>
+
+        <Link to="/contact" className="hm-about-secondary">
+          Let's Talk
+        </Link>
+      </div>
+
+    </div>
+
+    <div className="hm-about-visual" data-reveal="right">
+
+      <div className="hm-about-glow"></div>
+
+      <div className="hm-visual-card">
+
+        <div className="hm-visual-top">
+          <span className="hm-visual-dot"></span>
+          <span> CROWN TECH STUDIO </span>
+          <span className="hm-visual-status">● ONLINE</span>
+        </div>
+
+        <div className="hm-code-icon">
+          <CodeXml size={76}/>
+        </div>
+
+        <h3>Turning Ideas Into Reality</h3>
+
+        <p>
+          Technology that empowers businesses
+          and creates meaningful digital experiences.
+        </p>
+
+        <div className="hm-visual-tags">
+          <span>Web Development</span>
+          <span>UI/UX Design</span>
+          <span>Digital Solutions</span>
+          <span>Creative Technology</span>
+        </div>
+
+        <div className="hm-visual-bottom">
+          <span>INNOVATE</span>
+          <span>BUILD</span>
+          <span>GROW</span>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 
       {/* ───────── Services ───────── */}
       <section className="hm-section container hm-center" id="services">
@@ -208,10 +299,6 @@ const Home = () => {
         </h2>
         <Marquee />
       </section>
-
-      <div className="hm-stats">
-        <StatsSection />
-      </div>
 
       {/* ───────── Why us ───────── */}
       <section className="hm-section container hm-center">
