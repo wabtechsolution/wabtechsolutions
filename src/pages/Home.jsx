@@ -33,15 +33,15 @@ const Home = () => {
   return (
     <div className="home" ref={pageRef}>
       <Seo
-        title="Web & App Development Agency in Mohali | Crown Tech Studio"
-        description="Mohali-based studio building production-grade websites, mobile apps, UI/UX design and final-year academic projects — clean code, full docs and viva support."
+        title="Best Web & App Development Agency | Crown Tech Studio"
+        description="Studio building production-grade websites, mobile apps, UI/UX design and final-year academic projects — clean code, full docs and viva support."
         path="/"
       />
 
       {/* ───────── Hero ───────── */}
       <section className="hm-hero">
         <div className="container hm-hero-inner rise">
-          <p className="hm-pill">Web &amp; app development studio · Mohali</p>
+          <p className="hm-pill">Web &amp; app development studi</p>
           <h1 className="hm-title">
             <span className="hm-title-sm">We Build Your</span>
             <span className="hm-gradient hm-title-lg">Academic Projects</span>

@@ -13,8 +13,8 @@ const Contact = () => {
   return (
     <div className="contact-page" ref={pageRef}>
       <Seo
-        title="Contact crowntechstudio | Web & App Development in Mohali"
-        description="Talk to our Mohali team about your website, app, UI/UX or academic project. Send a message and we respond within 24 hours."
+        title="Contact Crown Tech Studio | Best Web & App Development"
+        description="Talk to our team about your website, app, UI/UX or academic project. Send a message and we respond within 24 hours."
         path="/contact"
       />
 
