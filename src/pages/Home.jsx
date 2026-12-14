@@ -34,8 +34,8 @@ const Home = () => {
   return (
     <div className="home" ref={pageRef}>
       <Seo
-        title="Web & App Development Agency in Mohali | WebTechSolution"
-        description="Mohali-based studio building production-grade websites, mobile apps, UI/UX design and final-year academic projects — clean code, full docs and viva support."
+        title="Best Web & App Development Agency | Crown Tech Studio"
+        description="Studio building production-grade websites, mobile apps, UI/UX design and final-year academic projects — clean code, full docs and viva support."
         path="/"
       />
 
@@ -43,7 +43,7 @@ const Home = () => {
       <section className="hm-hero">
         <img src={BannerImg} alt="error" className='banner-Img' />
         <div className="container hm-hero-inner rise">
-          <p className="hm-pill">Web &amp; app development studio · Mohali</p>
+          <p className="hm-pill">Web &amp; app development studi</p>
           <h1 className="hm-title">
             <span className="hm-title-sm">We Build Your</span>
             <span className="hm-gradient hm-title-lg">Academic Projects</span>
@@ -79,7 +79,7 @@ const Home = () => {
             A studio built <span className="hm-gradient">by students, for students</span>
           </h2>
           <p className="hm-text">
-            WebTechSolution crafts academic and real-world projects with the polish of a production team. From idea to
+            Crown Tech Studio crafts academic and real-world projects with the polish of a production team. From idea to
             viva — we ship code that actually works, with clean documentation and reports your professors will love.
           </p>
           <div className="hm-actions hm-actions--start">

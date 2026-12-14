@@ -17,13 +17,41 @@ const NotFound = lazy(() => import('../pages/NotFound'));
 const LEGACY_SERVICE_PATHS = ['webdevelopment', 'appdevelopment', 'academicprojects', 'uidesigns'];
 
 // One URL per page: /Services -> /services (avoids duplicate-content signals)
+// function CanonicalPath() {
+//   const { pathname, search, hash } = useLocation();
+//   const navigate = useNavigate();
+//   useEffect(() => {
+//     const lower = pathname.toLowerCase();
+//     if (pathname !== lower) navigate(`${lower}${search}${hash}`, { replace: true });
+//   }, [pathname, search, hash, navigate]);
+//   return null;
+// }
+const SITE_URL = 'https://www.crowntechstudio.co.in';
+
 function CanonicalPath() {
   const { pathname, search, hash } = useLocation();
   const navigate = useNavigate();
+
   useEffect(() => {
     const lower = pathname.toLowerCase();
-    if (pathname !== lower) navigate(`${lower}${search}${hash}`, { replace: true });
+    if (pathname !== lower) {
+      navigate(`${lower}${search}${hash}`, { replace: true });
+      return;
+    }
+
+    // Remove trailing slash (except for homepage) to keep URLs consistent
+    const cleanPath = lower === '/' ? '/' : lower.replace(/\/+$/, '');
+    const canonicalUrl = `${SITE_URL}${cleanPath}`;
+
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.setAttribute('rel', 'canonical');
+      document.head.appendChild(link);
+    }
+    link.setAttribute('href', canonicalUrl);
   }, [pathname, search, hash, navigate]);
+
   return null;
 }
 

@@ -92,7 +92,7 @@ const Navbar = () => {
       <header className={`Nav${scrolled ? ' Nav--scrolled' : ''}`}>
         <nav className="Navpages" aria-label="Primary">
           <Link to="/" className="Webname">
-            WebTechSolution
+            Crown Tech Studio
           </Link>
 
           <div className="nav-links">

@@ -11,8 +11,8 @@ const Portfolio = () => {
   return (
     <div ref={ref}>
       <Seo
-        title="Portfolio: Web, App, AI/ML & UI/UX Projects | WebTechSolution"
-        description="Browse academic and real-world projects shipped by WebTechSolution: dashboards, mobile apps, AI chatbots, learning platforms and UI/UX design systems."
+        title="Portfolio: Web, App, AI/ML & UI/UX Projects | Crown Tech Studio"
+        description="Browse academic and real-world projects shipped by Crown Tech Studio: dashboards, mobile apps, AI chatbots, learning platforms and UI/UX design systems."
         path="/portfolio"
       />
 
