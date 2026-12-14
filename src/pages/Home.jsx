@@ -1,6 +1,6 @@
 import { useRef, useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-
+import { Database } from "lucide-react";
 import {
   ArrowRight,
   Clock9,
@@ -88,6 +88,35 @@ const Home = () => {
   const pageRef = useRef(null);
   useReveal(pageRef);
 
+  // Services Section
+
+  const AGENCY_SERVICES = [
+    {
+      icon: CodeXml,
+      title: "Web Development",
+      tagline: "Modern, responsive and high-performance websites.",
+      slug: "web-development",
+    },
+    {
+      icon: Smartphone,
+      title: "App Development",
+      tagline: "Powerful mobile applications built for growth.",
+      slug: "app-development",
+    },
+    {
+      icon: Palette,
+      title: "UI/UX & Product Design",
+      tagline: "Intuitive interfaces and meaningful user experiences.",
+      slug: "ui-ux-design",
+    },
+    {
+      icon: Database,
+      title: "Custom Software Solutions",
+      tagline: "Smart software tailored to your business needs.",
+      slug: "custom-software",
+    },
+  ];
+
   return (
     <div className="home" ref={pageRef}>
       <Seo
@@ -143,6 +172,7 @@ const Home = () => {
       <div className="hm-stats">
         <StatsSection />
       </div>
+
       {/* ───────── About ───────── */}
       {/* <section className="hm-section container hm-about" id="about">
         <div data-reveal="left">
@@ -171,96 +201,88 @@ const Home = () => {
         </div>
       </section> */}
 
-      
-{/* ABOUT SECTION */}
-<section className="hm-about-section" id="about">
-  <div className="hm-about-wrapper">
+      {/* ABOUT SECTION */}
 
-    <div className="hm-about-content" data-reveal="left">
+      <section className="hm-about-section" id="about">
+        <div className="hm-about-wrapper">
+          <div className="hm-about-content" data-reveal="left">
+            <span className="hm-about-label">
+              <Sparkles size={16} />
+              WHO WE ARE
+            </span>
 
-      <span className="hm-about-label">
-        <Sparkles size={16} />
-        WHO WE ARE
-      </span>
+            <h2>
+              Your Vision.
+              <br />
+              Our Technology.
+              <br />
+              <span>Infinite Possibilities.</span>
+            </h2>
 
-      <h2>
-        Your Vision.
-        <br />
-        Our Technology.
-        <br />
-        <span>Infinite Possibilities.</span>
-      </h2>
+            <p className="hm-about-description">
+              Crown Tech Studio is a technology and digital solutions agency
+              helping businesses, startups, and brands turn ambitious ideas into
+              powerful digital experiences.
+            </p>
 
-      <p className="hm-about-description">
-        Crown Tech Studio is a technology and digital solutions
-        agency helping businesses, startups, and brands turn
-        ambitious ideas into powerful digital experiences.
-      </p>
+            <p className="hm-about-description">
+              From custom websites and scalable applications to modern UI/UX
+              design and creative digital solutions, we combine innovation,
+              strategy, and technology to help your business move forward.
+            </p>
 
-      <p className="hm-about-description">
-        From custom websites and scalable applications to
-        modern UI/UX design and creative digital solutions,
-        we combine innovation, strategy, and technology
-        to help your business move forward.
-      </p>
+            <div className="hm-about-buttons">
+              <Link to="/services" className="hm-about-primary">
+                Explore Our Services <ArrowRight size={19} />
+              </Link>
 
-      <div className="hm-about-buttons">
-        <Link to="/services" className="hm-about-primary">
-          Explore Our Services <ArrowRight size={19}/>
-        </Link>
+              <Link to="/contact" className="hm-about-secondary">
+                Let's Talk
+              </Link>
+            </div>
+          </div>
 
-        <Link to="/contact" className="hm-about-secondary">
-          Let's Talk
-        </Link>
-      </div>
+          <div className="hm-about-visual" data-reveal="right">
+            <div className="hm-about-glow"></div>
 
-    </div>
+            <div className="hm-visual-card">
+              <div className="hm-visual-top">
+                <span className="hm-visual-dot"></span>
+                <span> CROWN TECH STUDIO </span>
+                <span className="hm-visual-status">● ONLINE</span>
+              </div>
 
-    <div className="hm-about-visual" data-reveal="right">
+              <div className="hm-code-icon">
+                <CodeXml size={76} />
+              </div>
 
-      <div className="hm-about-glow"></div>
+              <h3>Turning Ideas Into Reality</h3>
 
-      <div className="hm-visual-card">
+              <p>
+                Technology that empowers businesses and creates meaningful
+                digital experiences.
+              </p>
 
-        <div className="hm-visual-top">
-          <span className="hm-visual-dot"></span>
-          <span> CROWN TECH STUDIO </span>
-          <span className="hm-visual-status">● ONLINE</span>
+              <div className="hm-visual-tags">
+                <span>Web Development</span>
+                <span>UI/UX Design</span>
+                <span>Digital Solutions</span>
+                <span>Creative Technology</span>
+              </div>
+
+              <div className="hm-visual-bottom">
+                <span>INNOVATE</span>
+                <span>BUILD</span>
+                <span>GROW</span>
+              </div>
+            </div>
+          </div>
         </div>
-
-        <div className="hm-code-icon">
-          <CodeXml size={76}/>
-        </div>
-
-        <h3>Turning Ideas Into Reality</h3>
-
-        <p>
-          Technology that empowers businesses
-          and creates meaningful digital experiences.
-        </p>
-
-        <div className="hm-visual-tags">
-          <span>Web Development</span>
-          <span>UI/UX Design</span>
-          <span>Digital Solutions</span>
-          <span>Creative Technology</span>
-        </div>
-
-        <div className="hm-visual-bottom">
-          <span>INNOVATE</span>
-          <span>BUILD</span>
-          <span>GROW</span>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
+      </section>
 
       {/* ───────── Services ───────── */}
-      <section className="hm-section container hm-center" id="services">
+
+      {/* <section className="hm-section container hm-center" id="services">
         <div data-reveal>
           <p className="hm-pill">What we do</p>
           <h2 className="hm-h2">
@@ -289,9 +311,54 @@ const Home = () => {
             View All services <ArrowRight size={20} aria-hidden="true" />
           </Link>
         </div>
+      </section> */}
+
+      {/* services Section */}
+
+      <section className="hm-section container hm-center" id="services">
+        <div data-reveal>
+          <p className="hm-pill">Our Expertise</p>
+
+          <h2 className="hm-h2">
+            Digital Solutions That{" "}
+            <span className="hm-gradient">Move Business Forward.</span>
+          </h2>
+
+          <p className="hm-text">
+            We combine technology, creativity and innovation to build digital
+            solutions that help businesses grow, compete and succeed.
+          </p>
+        </div>
+
+        <ul className="hm-grid hm-grid--services">
+          {AGENCY_SERVICES.map((service) => {
+            const Icon = service.icon;
+
+            return (
+              <li key={service.slug} data-reveal>
+                <Link to={`/services/${service.slug}`} className="hm-service">
+                  <span className="hm-icon hm-icon--purple">
+                    <Icon size={26} />
+                  </span>
+
+                  <h3>{service.title}</h3>
+                  <p>{service.tagline}</p>
+                  <span className="service-arrow">Explore Service →</span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+
+        <div data-reveal>
+          <Link to="/services" className="hm-btn hm-btn--primary">
+            Explore All Services <ArrowRight size={20} />
+          </Link>
+        </div>
       </section>
 
       {/* ───────── Tech marquee ───────── */}
+
       <section className="hm-marquee" aria-labelledby="stack-heading">
         <p className="hm-eyebrow">Technologies we use</p>
         <h2 id="stack-heading" className="hm-h3">
