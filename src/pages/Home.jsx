@@ -24,6 +24,8 @@ import { serviceData } from "../data/serviceData";
 import "../styles/Home.css";
 import BannerImg from "../../public/assets/Moody Triple-Laptop Coding Studio.png";
 import Features from "../components/Features";
+import WhyChooseUs from "./WhyChooseUs";
+// import OurProcess from "./OurProcess";
 const SERVICE_ICONS = { CodeXml, Smartphone, GraduationCap, Palette };
 const ICON_TONES = ["pink", "purple", "gradient", "gradient"];
 
@@ -203,7 +205,7 @@ const Home = () => {
 
       {/* ABOUT SECTION */}
 
-      <section className="hm-about-section" id="about">
+      <section className="hm-about-section container" id="about">
         <div className="hm-about-wrapper">
           <div className="hm-about-content" data-reveal="left">
             <span className="hm-about-label">
@@ -368,7 +370,7 @@ const Home = () => {
       </section>
 
       {/* ───────── Why us ───────── */}
-      <section className="hm-section container hm-center">
+      {/* <section className="hm-section container hm-center">
         <div data-reveal>
           <p className="hm-pill">Why choose us</p>
           <h2 className="hm-h2">
@@ -386,8 +388,15 @@ const Home = () => {
             </li>
           ))}
         </ul>
+      </section> */}
+
+      <section className="hm-section container hm-center">
+          <WhyChooseUs/>
       </section>
 
+
+          {/* Our Process Section */}
+          x
       {/* ───────── Testimonials ───────── */}
       <section className="hm-section container hm-center hm-testimonials">
         <div data-reveal>
