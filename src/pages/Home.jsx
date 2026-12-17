@@ -25,6 +25,7 @@ import "../styles/Home.css";
 import BannerImg from "../../public/assets/Moody Triple-Laptop Coding Studio.png";
 import Features from "../components/Features";
 import WhyChooseUs from "./WhyChooseUs";
+import CTASection from "./CTASection";
 // import OurProcess from "./OurProcess";
 const SERVICE_ICONS = { CodeXml, Smartphone, GraduationCap, Palette };
 const ICON_TONES = ["pink", "purple", "gradient", "gradient"];
@@ -410,7 +411,7 @@ const Home = () => {
 
       {/* ───────── CTA ───────── */}
       <section className="hm-section container">
-        <div className="hm-cta" data-reveal>
+        {/* <div className="hm-cta" data-reveal>
           <h2 className="hm-h2 hm-h2--cta">
             Ready to build something{" "}
             <span className="hm-gradient">remarkable?</span>
@@ -426,7 +427,8 @@ const Home = () => {
               View Portfolio
             </Link>
           </div>
-        </div>
+        </div> */}
+        <CTASection/>
       </section>
     </div>
   );
