@@ -744,3 +744,48 @@
   }
 }
 
+
+
+/* Banner background image */
+.hm-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-picture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.banner-Img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.6;
+  display: block;
+}
+
+.hm-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* Mobile background image */
+@media screen and (max-width: 576px) {
+  .banner-Img {
+    object-position: center;
+    opacity: 0.55;
+  }
+
+  .banner-picture {
+    height: 100%;
+  }
+
+  .hm-hero-inner {
+    padding: 100px 18px 45px;
+  }
+}
