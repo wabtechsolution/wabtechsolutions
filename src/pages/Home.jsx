@@ -110,13 +110,13 @@ const Home = () => {
       icon: Palette,
       title: "UI/UX & Product Design",
       tagline: "Intuitive interfaces and meaningful user experiences.",
-      slug: "ui-designs",
+      slug: "uidesigns",
     },
     {
       icon: Database,
       title: "Custom Software Solutions",
       tagline: "Smart software tailored to your business needs.",
-      slug: "academic-projects",
+      slug: "academicprojects",
     },
   ];
 
