@@ -184,7 +184,7 @@ function Contact() {
 
             <div className="contact-detail-list">
               <a
-                href="mailto:contact@crowntechstudio.in"
+                href="mailto:wabtechsolution2026@gmail.com"
                 className="contact-detail-card"
               >
                 <div className="contact-detail-icon">
@@ -193,14 +193,14 @@ function Contact() {
 
                 <div>
                   <span>Email us</span>
-                  <h3>contact@crowntechstudio.in</h3>
+                  <h3>wabtechsolution2026@gmail.com</h3>
                 </div>
 
                 <ArrowUpRight className="contact-detail-arrow" size={18} />
               </a>
 
               <a
-                href="https://wa.me/919876543210"
+                href="https://wa.me/90566 58330"
                 target="_blank"
                 rel="noreferrer"
                 className="contact-detail-card"
@@ -211,7 +211,7 @@ function Contact() {
 
                 <div>
                   <span>WhatsApp</span>
-                  <h3>+91 98765 43210</h3>
+                  <h3>+91 90566 58330</h3>
                 </div>
 
                 <ArrowUpRight className="contact-detail-arrow" size={18} />
@@ -220,11 +220,6 @@ function Contact() {
               <div className="contact-detail-card">
                 <div className="contact-detail-icon">
                   <MapPin size={21} />
-                </div>
-
-                <div>
-                  <span>Our Location</span>
-                  <h3>Mohali, Punjab, India</h3>
                 </div>
               </div>
 
