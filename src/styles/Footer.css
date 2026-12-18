@@ -9,7 +9,19 @@
   gap: 32px;
 }
 
-.footer-brand h3 { font-size: 24px; font-family: 'Space Grotesk', sans-serif; margin-bottom: 16px; }
+.footer-logo{
+  display: flex;
+  align-items: center;
+  /* justify-content: center; */
+  gap: 10px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.logo{
+  width: 50px;
+  height: 50px;
+}
+.footer-brand h3 { font-size: 24px; font-family: 'Space Grotesk', sans-serif; }
 .footer-brand p { color: #6b7280; font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
 .footer-contact-item { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; color: #6b7280; font-size: 14px; min-width: 0; }
 .footer-contact-item svg { flex-shrink: 0; }

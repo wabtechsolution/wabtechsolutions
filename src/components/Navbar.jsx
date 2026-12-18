@@ -91,9 +91,12 @@ const Navbar = () => {
 
       <header className={`Nav${scrolled ? ' Nav--scrolled' : ''}`}>
         <nav className="Navpages" aria-label="Primary">
+          <div className="nav-bar-logo">
+            <img src="../../public/assets/Crown-Tech-Logo.jpeg"  className="logo" alt="Crown Tech Logo" />
           <Link to="/" className="Webname">
             Crown Tech Studio
           </Link>
+          </div>
 
           <div className="nav-links">
             {LINKS.map((link) => (

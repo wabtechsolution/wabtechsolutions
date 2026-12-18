@@ -25,7 +25,10 @@ const Footer = () => {
     <footer className="footer">
       <div className="footer-content">
         <div className="footer-brand">
+          <div className="footer-logo">
+            <img src="../../public/assets/Crown-Tech-Logo.jpeg" alt="Crown Tech Logo" className='logo' />
           <h3 className="gradient-text">{SITE.name}</h3>
+          </div>
           <p>
             We build academic projects engineered like real-world products. Premium quality, fair pricing, made for
             students.
