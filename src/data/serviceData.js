@@ -19,7 +19,7 @@ export const serviceData = [
   {
     id: 1,
     slug: "webdevelopment",
-    routePath: "/Webdevelopment",
+    routePath: "/webdevelopment",
     title: "Web Development",
     shortTitle: "Web development",
     tagline: "Production grade web apps",
@@ -60,7 +60,7 @@ export const serviceData = [
   {
     id: 2,
     slug: "appdevelopment",
-    routePath: "/Appdevelopment",
+    routePath: "/appdevelopment",
     title: "App Development",
     shortTitle: "App development",
     tagline: "Cross-platform mobile apps",
@@ -99,7 +99,7 @@ export const serviceData = [
   {
     id: 3,
     slug: "academicprojects",
-    routePath: "/Academicprojects",
+    routePath: "/academicprojects",
     title: "Academic Projects",
     shortTitle: "Academic projects",
     tagline: "Major and minor final year builds",
@@ -138,7 +138,7 @@ export const serviceData = [
   {
     id: 4,
     slug: "uidesigns",
-    routePath: "/Uidesigns",
+    routePath: "/uidesigns",
     title: "UI/UX Design",
     shortTitle: "UI/UX design",
     tagline: "Pixel perfect product design",
