@@ -184,7 +184,7 @@ function Contact() {
 
             <div className="contact-detail-list">
               <a
-                href="mailto:wabtechsolution2026@gmail.com"
+                href="mailto:contact.crowntechstudio@gmail.com"
                 className="contact-detail-card"
               >
                 <div className="contact-detail-icon">
@@ -193,7 +193,7 @@ function Contact() {
 
                 <div>
                   <span>Email us</span>
-                  <h3>wabtechsolution2026@gmail.com</h3>
+                  <h3>contact.crowntechstudio@gmail.com</h3>
                 </div>
 
                 <ArrowUpRight className="contact-detail-arrow" size={18} />
