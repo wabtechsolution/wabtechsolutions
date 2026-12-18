@@ -200,7 +200,7 @@ function Contact() {
               </a>
 
               <a
-                href="https://wa.me/90566 58330"
+                href="https://wa.me/9056658330"
                 target="_blank"
                 rel="noreferrer"
                 className="contact-detail-card"
