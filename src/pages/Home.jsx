@@ -98,25 +98,25 @@ const Home = () => {
       icon: CodeXml,
       title: "Web Development",
       tagline: "Modern, responsive and high-performance websites.",
-      slug: "web-development",
+      slug: "webdevelopment",
     },
     {
       icon: Smartphone,
       title: "App Development",
       tagline: "Powerful mobile applications built for growth.",
-      slug: "app-development",
+      slug: "appdevelopment",
     },
     {
       icon: Palette,
       title: "UI/UX & Product Design",
       tagline: "Intuitive interfaces and meaningful user experiences.",
-      slug: "ui-ux-design",
+      slug: "ui-designs",
     },
     {
       icon: Database,
       title: "Custom Software Solutions",
       tagline: "Smart software tailored to your business needs.",
-      slug: "custom-software",
+      slug: "academic-projects",
     },
   ];
 
