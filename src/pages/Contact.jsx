@@ -94,8 +94,6 @@
 
 // export default Contact;
 
-
-
 import { Link } from "react-router-dom";
 import {
   ArrowUpRight,
@@ -115,14 +113,12 @@ import "../styles/Contact.css";
 function Contact() {
   return (
     <main className="contact-page">
-
       {/* HERO */}
-      <section className="contact-hero">
+      {/* <section className="contact-hero">
         <div className="contact-hero-orb contact-orb-one"></div>
         <div className="contact-hero-orb contact-orb-two"></div>
 
         <div className="contact-hero-content">
-
           <span className="contact-eyebrow">
             <Sparkles size={15} />
             GET IN TOUCH
@@ -135,35 +131,44 @@ function Contact() {
           </h1>
 
           <p>
-            Have a project in mind? Looking for a reliable technology
-            partner? Tell us what you envision, and let's make it happen.
+            Have a project in mind? Looking for a reliable technology partner?
+            Tell us what you envision, and let's make it happen.
           </p>
 
           <a href="#contact-details" className="contact-hero-btn">
             Let's Talk
             <ArrowUpRight size={18} />
           </a>
-
         </div>
 
         <div className="contact-hero-footer">
           <span>GOOD WORK. GREAT RELATIONSHIPS.</span>
           <span>CROWN TECH STUDIO</span>
         </div>
+      </section> */}
+      <section className="contact-hero">
+        <div className="contact-hero-content">
+          <span className="contact-tag">Get in Touch</span>
+          <h1>
+            Let's Build Something
+            <span> Extraordinary Together.</span>
+          </h1>
+          <p>
+            Have a project in mind? Looking for a reliable technology partner?
+            Tell us what you envision, and let's make it happen.
+          </p>
+          <a href="#contact-form" className="contact-hero-btn">
+            Let's Talk ↗
+          </a>
+        </div>
       </section>
-
 
       {/* CONTACT DETAILS + FORM */}
       <section className="contact-main" id="contact-details">
-
         <div className="contact-wrapper">
-
           {/* LEFT SIDE */}
           <div className="contact-left">
-
-            <span className="contact-label">
-              CONTACT INFORMATION
-            </span>
+            <span className="contact-label">CONTACT INFORMATION</span>
 
             <h2>
               Let's start a
@@ -172,15 +177,12 @@ function Contact() {
             </h2>
 
             <p className="contact-description">
-              Every great project starts with a conversation.
-              Whether you need a website, mobile application,
-              custom software or an AI-powered solution, our team
-              is ready to help you move forward.
+              Every great project starts with a conversation. Whether you need a
+              website, mobile application, custom software or an AI-powered
+              solution, our team is ready to help you move forward.
             </p>
 
-
             <div className="contact-detail-list">
-
               <a
                 href="mailto:contact@crowntechstudio.in"
                 className="contact-detail-card"
@@ -196,7 +198,6 @@ function Contact() {
 
                 <ArrowUpRight className="contact-detail-arrow" size={18} />
               </a>
-
 
               <a
                 href="https://wa.me/919876543210"
@@ -216,7 +217,6 @@ function Contact() {
                 <ArrowUpRight className="contact-detail-arrow" size={18} />
               </a>
 
-
               <div className="contact-detail-card">
                 <div className="contact-detail-icon">
                   <MapPin size={21} />
@@ -228,7 +228,6 @@ function Contact() {
                 </div>
               </div>
 
-
               <div className="contact-detail-card">
                 <div className="contact-detail-icon">
                   <Globe2 size={21} />
@@ -239,27 +238,21 @@ function Contact() {
                   <h3>Serving Clients Worldwide</h3>
                 </div>
               </div>
-
             </div>
-
 
             <div className="contact-response-note">
               <CheckCircle2 size={19} />
 
               <p>
-                We aim to respond to all project enquiries
-                within one business day.
+                We aim to respond to all project enquiries within one business
+                day.
               </p>
             </div>
-
           </div>
-
 
           {/* RIGHT SIDE FORM */}
           <div className="contact-form-card" id="contact-form">
-
             <div className="contact-form-top">
-
               <div className="contact-form-icon">
                 <Send size={21} />
               </div>
@@ -267,22 +260,12 @@ function Contact() {
               <div>
                 <span>YOUR NEXT PROJECT</span>
                 <h2>Tell us about it.</h2>
-                <p>
-                  Share a few details and we'll get back to you.
-                </p>
+                <p>Share a few details and we'll get back to you.</p>
               </div>
-
             </div>
 
-
-            <form
-              className="contact-form"
-              action="/api/contact"
-              method="POST"
-            >
-
+            <form className="contact-form" action="/api/contact" method="POST">
               <div className="contact-input-row">
-
                 <div className="contact-field">
                   <label htmlFor="full-name">
                     Full Name <span>*</span>
@@ -297,7 +280,6 @@ function Contact() {
                   />
                 </div>
 
-
                 <div className="contact-field">
                   <label htmlFor="email">
                     Email Address <span>*</span>
@@ -311,16 +293,11 @@ function Contact() {
                     required
                   />
                 </div>
-
               </div>
 
-
               <div className="contact-input-row">
-
                 <div className="contact-field">
-                  <label htmlFor="phone">
-                    Phone Number
-                  </label>
+                  <label htmlFor="phone">Phone Number</label>
 
                   <input
                     type="tel"
@@ -330,11 +307,8 @@ function Contact() {
                   />
                 </div>
 
-
                 <div className="contact-field">
-                  <label htmlFor="company">
-                    Company / Business
-                  </label>
+                  <label htmlFor="company">Company / Business</label>
 
                   <input
                     type="text"
@@ -343,21 +317,14 @@ function Contact() {
                     placeholder="Your company name"
                   />
                 </div>
-
               </div>
-
 
               <div className="contact-field">
                 <label htmlFor="service">
                   Service Interested In <span>*</span>
                 </label>
 
-                <select
-                  id="service"
-                  name="service"
-                  defaultValue=""
-                  required
-                >
+                <select id="service" name="service" defaultValue="" required>
                   <option value="" disabled>
                     Choose a service
                   </option>
@@ -372,7 +339,6 @@ function Contact() {
                   <option>Other</option>
                 </select>
               </div>
-
 
               <div className="contact-field">
                 {/* <label htmlFor="budget">
@@ -397,7 +363,6 @@ function Contact() {
                 </select> */}
               </div>
 
-
               <div className="contact-field">
                 <label htmlFor="message">
                   Project Details <span>*</span>
@@ -412,30 +377,22 @@ function Contact() {
                 ></textarea>
               </div>
 
-
               <button type="submit" className="contact-submit">
                 Send Your Enquiry
                 <ArrowUpRight size={18} />
               </button>
 
               <p className="contact-form-note">
-                Your information will only be used to respond
-                to your enquiry.
+                Your information will only be used to respond to your enquiry.
               </p>
-
             </form>
-
           </div>
-
         </div>
       </section>
 
-
       {/* BOTTOM CTA */}
       <section className="contact-cta">
-
         <div className="contact-cta-content">
-
           <span>LET'S MAKE IT HAPPEN</span>
 
           <h2>
@@ -445,22 +402,18 @@ function Contact() {
           </h2>
 
           <p>
-            Your vision deserves the right technology partner.
-            Let's build something meaningful.
+            Your vision deserves the right technology partner. Let's build
+            something meaningful.
           </p>
 
           <Link to="/portfolio" className="contact-cta-btn">
             Explore Our Work
             <ArrowUpRight size={18} />
           </Link>
-
         </div>
-
       </section>
-
     </main>
   );
 }
 
 export default Contact;
-
