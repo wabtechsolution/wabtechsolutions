@@ -1,4 +1,4 @@
-.qt-page {
+/* .qt-page {
   min-height: 100vh;
   overflow-x: clip;
   padding: 100px 16px 56px;
@@ -27,4 +27,359 @@
   .qt-wrap { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 56px; align-items: start; }
   .qt-intro { position: sticky; top: 120px; }
   .qt-card { padding: 40px; }
+} */
+
+
+
+
+/* ===== QUOTE PAGE ===== */
+
+.quote-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 65px 5% 35px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(ellipse at 5% 15%, rgba(183, 104, 255, 0.11), transparent 40%),
+    radial-gradient(ellipse at 95% 85%, rgba(91, 161, 255, 0.12), transparent 40%),
+    #faf9ff;
+  font-family: "Inter", sans-serif;
 }
+
+.quote-layout {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 65px;
+}
+
+/* ===== LEFT CONTENT ===== */
+
+.quote-intro {
+  padding-top: 55px;
+}
+
+.quote-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 17px;
+  border: 1px solid #eee5fa;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #7938c7;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 27px;
+}
+
+.quote-intro h1 {
+  color: #151525;
+  font-size: clamp(42px, 5vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+  font-weight: 750;
+  margin: 0 0 22px;
+}
+
+.quote-intro h1 span {
+  display: block;
+  background: linear-gradient(100deg, #8b35dc, #d83eb2, #6488ec);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.quote-description {
+  max-width: 480px;
+  color: #686879;
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 0 0 30px;
+}
+
+.quote-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.quote-benefit {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #555567;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.quote-benefit svg {
+  color: #20b5cf;
+  flex-shrink: 0;
+}
+
+.quote-note {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid #e9e5f1;
+  color: #777587;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quote-note-dot {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: #a43bdb;
+  box-shadow: 0 0 0 5px rgba(164, 59, 219, 0.1);
+}
+
+/* ===== FORM CARD ===== */
+
+.quote-form-card {
+  background: #ffffff;
+  border: 1px solid #eeeaf4;
+  border-radius: 24px;
+  padding: 38px 40px;
+  box-shadow: 0 18px 55px rgba(35, 24, 65, 0.055);
+}
+
+.quote-form-heading {
+  margin-bottom: 27px;
+}
+
+.quote-form-heading h2 {
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #171727;
+  margin: 0 0 12px;
+}
+
+.quote-form-heading p {
+  font-size: 13px;
+  color: #85838f;
+  margin: 0;
+}
+
+.quote-form-heading p span,
+.quote-field label span {
+  color: #e34c69;
+}
+
+.quote-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 17px;
+}
+
+.quote-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.quote-field-full {
+  grid-column: 1 / -1;
+}
+
+.quote-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444454;
+  margin-bottom: 9px;
+}
+
+.quote-field input,
+.quote-field select,
+.quote-field textarea {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid #dedde5;
+  background: #fbfbfc;
+  color: #222231;
+  border-radius: 11px;
+  padding: 14px 15px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.quote-field input,
+.quote-field select {
+  height: 51px;
+}
+
+.quote-field textarea {
+  min-height: 135px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.quote-field input::placeholder,
+.quote-field textarea::placeholder {
+  color: #9999a4;
+}
+
+.quote-field input:focus,
+.quote-field select:focus,
+.quote-field textarea:focus {
+  background: #fff;
+  border-color: #a64cdd;
+  box-shadow: 0 0 0 4px rgba(166, 76, 221, 0.09);
+}
+
+.quote-field select {
+  cursor: pointer;
+}
+
+.quote-submit {
+  width: 100%;
+  min-height: 54px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(100deg, #8538dc, #d63eae);
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 650;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.quote-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(151, 57, 205, 0.25);
+}
+
+.quote-privacy {
+  text-align: center;
+  color: #9694a0;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 16px 0 0;
+}
+
+/* ===== BOTTOM LINK ===== */
+
+.quote-bottom-link {
+  max-width: 1250px;
+  margin: 35px auto 0;
+  text-align: center;
+  color: #777587;
+  font-size: 13px;
+}
+
+.quote-bottom-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #963ed1;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.quote-bottom-link a:hover {
+  color: #d43cac;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 1000px) {
+  .quote-page {
+    padding: 50px 4% 30px;
+  }
+
+  .quote-layout {
+    gap: 35px;
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  .quote-intro {
+    padding-top: 25px;
+  }
+
+  .quote-form-card {
+    padding: 30px 25px;
+  }
+
+  .quote-intro h1 {
+    font-size: 43px;
+  }
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 700px) {
+  .quote-page {
+    padding: 40px 18px 30px;
+  }
+
+  .quote-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .quote-intro {
+    padding-top: 0;
+  }
+
+  .quote-intro h1 {
+    font-size: 43px;
+    letter-spacing: -1.8px;
+  }
+
+  .quote-description {
+    font-size: 15px;
+  }
+
+  .quote-benefits {
+    gap: 15px;
+  }
+
+  .quote-form-card {
+    padding: 26px 20px;
+    border-radius: 19px;
+  }
+
+  .quote-form-heading h2 {
+    font-size: 21px;
+  }
+
+  .quote-fields {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .quote-field-full {
+    grid-column: auto;
+  }
+
+  .quote-note {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 380px) {
+  .quote-intro h1 {
+    font-size: 36px;
+  }
+
+  .quote-form-card {
+    padding: 23px 15px;
+  }
+}
+

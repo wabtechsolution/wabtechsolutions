@@ -3,7 +3,7 @@ import Seo from '../components/Seo';
 import PortfolioBottom from '../components/Portfoloiobottom';
 import useReveal from '../hooks/useReveal';
 import '../styles/Portfolio.css';
-
+import { Sparkles, ArrowUpRight } from "lucide-react";
 const Portfolio = () => {
   const ref = useRef(null);
   useReveal(ref);
@@ -16,7 +16,7 @@ const Portfolio = () => {
         path="/portfolio"
       />
 
-      <section className="pf-hero">
+      {/* <section className="pf-hero">
         <div className="container rise">
           <p className="pf-pill">Our Work</p>
           <h1 className="pf-title">
@@ -31,7 +31,38 @@ const Portfolio = () => {
         <h2 className="pf-h2">
           Projects we've <span>shipped.</span>
         </h2>
-      </section>
+      </section> */}
+
+
+<section className="portfolio-hero">
+  <div className="portfolio-hero-overlay"></div>
+
+  <div className="portfolio-hero-inner">
+    <span className="portfolio-eyebrow">
+      <Sparkles size={15} />
+      OUR WORK & EXPERTISE
+    </span>
+
+    <h1>
+      Ideas turned into
+      <br />
+      <span>digital experiences.</span>
+    </h1>
+
+    <p>
+      Explore our work across web development, mobile applications,
+      AI-powered solutions and digital design.
+    </p>
+
+    <a href="#portfolio-projects" className="portfolio-hero-link">
+      Explore Projects
+      <ArrowUpRight size={18} />
+    </a>
+  </div>
+
+  <div className="portfolio-hero-glow"></div>
+</section>
+
 
       <PortfolioBottom />
     </div>
