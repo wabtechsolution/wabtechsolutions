@@ -204,7 +204,9 @@
       rgba(255,255,255,0.15),
       rgba(255,255,255,0.05)
     ),
-    url("../../public/assets/Data\ technology\ Photos\ -\ Download\ Free\ High-Quality\ Pictures\ _\ Magnific\ \(formerly\ Freepik\).jpeg") center / cover no-repeat;
+    url("../../public/assets/contact-Banner.jpeg") ;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 .contact-hero-content {

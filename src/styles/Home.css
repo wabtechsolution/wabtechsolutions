@@ -689,9 +689,12 @@
   }
 }
 
-.hm-section:last-child {
+.
+:last-child {
   padding-bottom: 20px;
 } */
+
+
 
 /* Animation text CSS */
 
@@ -740,3 +743,4 @@
     transition: none;
   }
 }
+
