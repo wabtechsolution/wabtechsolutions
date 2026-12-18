@@ -217,11 +217,11 @@ function Contact() {
                 <ArrowUpRight className="contact-detail-arrow" size={18} />
               </a>
 
-              <div className="contact-detail-card">
+              {/* <div className="contact-detail-card">
                 <div className="contact-detail-icon">
                   <MapPin size={21} />
                 </div>
-              </div>
+              </div> */}
 
               <div className="contact-detail-card">
                 <div className="contact-detail-icon">
