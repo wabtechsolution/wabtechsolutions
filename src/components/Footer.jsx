@@ -3,6 +3,7 @@ import { Mail, Phone } from 'lucide-react';
 import { serviceData } from '../data/serviceData';
 import { SITE } from '../lib/siteConfig';
 import '../styles/Footer.css';
+import Logo from '../../public/assets/Crown-Tech-Logo.jpeg'
 
 // Inline SVGs: lucide-react removed its brand icons in newer versions, so these never break on upgrade.
 const svgProps = { width: 18, height: 18, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true };
@@ -26,7 +27,7 @@ const Footer = () => {
       <div className="footer-content">
         <div className="footer-brand">
           <div className="footer-logo">
-            <img src="../../public/assets/Crown-Tech-Logo.jpeg" alt="Crown Tech Logo" className='logo' />
+            <img src={Logo} alt="Crown Tech Logo" className='logo' />
           <h3 className="gradient-text">{SITE.name}</h3>
           </div>
           <p>

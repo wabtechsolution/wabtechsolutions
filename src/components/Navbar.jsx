@@ -2,6 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import '../styles/Navbar.css';
+import Logo from '../../public/assets/Crown-Tech-Logo.jpeg'
+
 
 const LINKS = [
   { to: '/', label: 'Home', end: true },
@@ -92,7 +94,7 @@ const Navbar = () => {
       <header className={`Nav${scrolled ? ' Nav--scrolled' : ''}`}>
         <nav className="Navpages" aria-label="Primary">
           <div className="nav-bar-logo">
-            <img src="../../public/assets/Crown-Tech-Logo.jpeg"  className="logo" alt="Crown Tech Logo" />
+            <img src={Logo} className="logo" alt="Crown Tech Logo" />
           <Link to="/" className="Webname">
             Crown Tech Studio
           </Link>
