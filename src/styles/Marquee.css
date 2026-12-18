@@ -1,4 +1,4 @@
-.marquee-wrapper { width: 100%; overflow: hidden; padding: 14px 0; white-space: nowrap; position: relative; }
+/* .marquee-wrapper { width: 100%; overflow: hidden; padding: 14px 0; white-space: nowrap; position: relative; }
 .marquee-track { display: flex; width: max-content; gap: 6px; animation: marqueeScroll 28s linear infinite; }
 .marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
 
@@ -17,4 +17,109 @@
 @keyframes marqueeScroll { from { transform: translateX(0); } to { transform: translateX(-33.333%); } }
 
 @media (min-width: 576px) { .Marqueebox { padding: 7px 12px; font-size: 13px; gap: 7px; } .Marqueespan { width: 7px; height: 7px; } }
-@media (min-width: 992px) { .Marqueebox { padding: 8px 16px; font-size: 14px; gap: 8px; border-radius: 10px; } .Marqueespan { width: 8px; height: 8px; } }
+@media (min-width: 992px) { .Marqueebox { padding: 8px 16px; font-size: 14px; gap: 8px; border-radius: 10px; } .Marqueespan { width: 8px; height: 8px; } } */
+
+
+
+.tech-section {
+  width: 100%;
+  padding: 45px 0;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.tech-track-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
+}
+
+.tech-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: 65px;
+  animation: techScroll 35s linear infinite;
+}
+
+.tech-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: #171c2b;
+  font-size: 17px;
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+
+.tech-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.tech-item:hover {
+  transform: translateY(-4px);
+}
+
+.tech-item:hover .tech-icon {
+  transform: scale(1.2);
+}
+
+@keyframes techScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.tech-track-wrapper:hover .tech-track {
+  animation-play-state: paused;
+}
+
+@media (max-width: 768px) {
+  .tech-section {
+    padding: 30px 0;
+  }
+
+  .tech-track {
+    gap: 40px;
+    animation-duration: 25s;
+  }
+
+  .tech-item {
+    font-size: 15px;
+    gap: 10px;
+  }
+
+  .tech-icon {
+    font-size: 27px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-track {
+    animation: none;
+  }
+}

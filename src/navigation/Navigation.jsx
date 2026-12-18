@@ -5,6 +5,7 @@ import Footer from '../components/Footer';
 import WhatsAppFloat from '../components/WhatsAppFloat';
 import Home from '../pages/Home';
 import '../styles/global-fixes.css';
+// import Features from '../components/Features';
 
 // Code-splitting: only the Home route ships in the first bundle; the rest load on demand.
 const Services = lazy(() => import('../pages/Services'));
@@ -84,6 +85,7 @@ const Navigation = () => (
       <Suspense fallback={<div className="route-loading" role="status">Loading…</div>}>
         <Routes>
           <Route path="/" element={<Home />} />
+          {/* <Route path='/features' element={<Features/>}/> */}
           <Route path="/services" element={<Services />} />
           <Route path="/services/:slug" element={<ServiceDetails />} />
           <Route path="/portfolio" element={<Portfolio />} />

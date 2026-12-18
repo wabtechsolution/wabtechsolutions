@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import '../styles/StatsSection.css';
 
 const STATS_DATA = [
-  { id: 1, target: 500, suffix: '+', label: 'Projects Delivered', decimal: false },
-  { id: 2, target: 2000, suffix: '+', label: 'Students Served', decimal: false },
-  { id: 3, target: 150, suffix: '+', label: 'Colleges Reached', decimal: false },
+  { id: 1, target: 5, suffix: '+', label: 'Projects Delivered', decimal: false },
+  { id: 2, target: 5, suffix: '+', label: 'Clients Served', decimal: false },
+  { id: 3, target: 5, suffix: '+', label: 'Happy Clients', decimal: false },
   { id: 4, target: 4.9, suffix: '/5', label: 'Average Rating', decimal: true },
 ];
 
