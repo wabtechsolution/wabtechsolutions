@@ -33,12 +33,11 @@ const setCanonical = (href) => {
  * Googlebot renders JavaScript, so these are indexed. (Social scrapers do not run JS - they read the
  * defaults in index.html.)
  */
-export default function Seo({ title, description, path = '/', image = '/og-image.png', noindex = false, jsonLd }) {
+export default function Seo({ title, description, path = '/', noindex = false, jsonLd }) {
   const ld = jsonLd ? JSON.stringify(jsonLd) : '';
 
   useEffect(() => {
     const url = absoluteUrl(path);
-    const img = image.startsWith('http') ? image : absoluteUrl(image);
 
     document.title = title;
     setMeta('name', 'description', description);
@@ -48,11 +47,9 @@ export default function Seo({ title, description, path = '/', image = '/og-image
     setMeta('property', 'og:title', title);
     setMeta('property', 'og:description', description);
     setMeta('property', 'og:url', url);
-    setMeta('property', 'og:image', img);
     setMeta('property', 'og:site_name', SITE.name);
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);
-    setMeta('name', 'twitter:image', img);
 
     let script;
     if (ld) {
@@ -63,7 +60,7 @@ export default function Seo({ title, description, path = '/', image = '/og-image
       document.head.appendChild(script);
     }
     return () => script?.remove();
-  }, [title, description, path, image, noindex, ld]);
+  }, [title, description, path, noindex, ld]);
 
   return null;
 }
