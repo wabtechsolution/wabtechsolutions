@@ -5,10 +5,10 @@ const val = (v) => (typeof v === 'string' ? v.trim() : '');
 
 export const SITE = {
   name: 'crowntechstudio',
-  url: (val(env.VITE_SITE_URL) || 'https://crowntechstudio.in').replace(/\/+$/, ''),
-  email: val(env.VITE_CONTACT_EMAIL) || 'contact@crowntechstudio.in',
-  phone: val(env.VITE_CONTACT_PHONE) || '+91 98765 43210',
-  whatsapp: (val(env.VITE_WHATSAPP_NUMBER) || '919876543210').replace(/\D/g, ''),
+  url: (val(env.VITE_SITE_URL) || 'https://crowntechstudio.co.in').replace(/\/+$/, ''),
+  email: val(env.VITE_CONTACT_EMAIL) || 'contact.crowntechstudio@gmail.com',
+  phone: val(env.VITE_CONTACT_PHONE) || '+91 90566 58330',
+  whatsapp: (val(env.VITE_WHATSAPP_NUMBER) || '919056658330').replace(/\D/g, ''),
   location: 'Mohali, Punjab',
   // Footer only renders the networks you actually fill in (no dead links to instagram.com etc.)
   social: {
